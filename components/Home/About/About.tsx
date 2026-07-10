@@ -43,7 +43,7 @@ const About = () => {
           <Image
             data-aos="fade-right"
             data-aos-anchor-placement="top-center"
-            src="/images/pexels-7.jpg"
+            src="/Images/pexels-7.jpg"
             alt="Let's grow your brand together"
             fill
             className="object-cover object-center"

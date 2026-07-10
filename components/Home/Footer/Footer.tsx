@@ -59,7 +59,7 @@ const Footer = () => {
 
           <div>
             <h3 className="text-white font-semibold text-base mb-6 relative after:content-['']
-              after:block after:w-8 after:h-[2px] after:bg-pink-500 after:mt-2">
+              after:block after:w-8 after:h-0.5 after:bg-pink-500 after:mt-2">
               Services
             </h3>
             <ul className="space-y-3">
@@ -77,7 +77,7 @@ const Footer = () => {
 
           <div>
             <h3 className="text-white font-semibold text-base mb-6 relative after:content-['']
-              after:block after:w-8 after:h-[2px] after:bg-pink-500 after:mt-2">
+              after:block after:w-8 after:h-0.5 after:bg-pink-500 after:mt-2">
               Company
             </h3>
             <ul className="space-y-3">
@@ -95,7 +95,7 @@ const Footer = () => {
 
           <div>
             <h3 className="text-white font-semibold text-base mb-6 relative after:content-['']
-              after:block after:w-8 after:h-[2px] after:bg-pink-500 after:mt-2">
+              after:block after:w-8 after:h-0.5 after:bg-pink-500 after:mt-2">
               Get In Touch
             </h3>
             <ul className="space-y-5">
