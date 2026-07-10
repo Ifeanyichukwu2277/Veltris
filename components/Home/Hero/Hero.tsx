@@ -135,19 +135,23 @@ const Hero = () => {
   return (
     <div className="relative min-h-screen flex items-center justify-center overflow-hidden">
 
+      {/* Image renders immediately on first paint — no flash of background color */}
       <div
         className="absolute inset-0 w-full h-full bg-cover bg-center"
         style={{ backgroundImage: `url('/Images/Gathering-photo.avif')` }}
       />
 
-      {mounted && isDark && (
+      {/* Video stays mounted permanently once ready — only opacity toggles, so no reload lag when switching themes */}
+      {mounted && (
         <video
           autoPlay
           loop
           muted
           playsInline
+          preload="auto"
           poster="/Images/Gathering-photo.avif"
-          className="absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-100"
+          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700
+            ${isDark ? "opacity-100" : "opacity-0 pointer-events-none"}`}
         >
           <source src="/Images/hero.mp4" type="video/mp4" />
         </video>
